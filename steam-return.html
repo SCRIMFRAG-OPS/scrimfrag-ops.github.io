@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SCRIMFRAG-OPS - Steam sign-in</title></head>
+<body style="margin:0;background:#07080A;color:#E8EBEE;font-family:'Segoe UI',Arial,sans-serif;display:flex;align-items:center;justify-content:center;height:100vh">
+<div style="text-align:center;max-width:440px;padding:24px">
+<div style="font:700 12px Consolas,monospace;color:#8FD0EE;letter-spacing:2px">SCRIMFRAG-OPS</div>
+<h1 style="margin:10px 0 8px;font-size:30px">Returning to the app...</h1>
+<p style="color:#8E98A3;line-height:1.5">If nothing happens, make sure SCRIMFRAG-OPS is open on this computer and start the Steam sign-in again.</p></div>
+<script>
+// Steam's reply is handed straight to the app running on THIS computer. Nothing is stored or sent anywhere else.
+location.replace("http://127.0.0.1:47321/steam" + location.search);
+</script></body></html>
